@@ -10,7 +10,7 @@ pub const PINNED_SERVER_VERSION: &str = env!("CARGO_PKG_VERSION");
 
 /// The GitHub repository that publishes native server releases.
 #[allow(dead_code)]
-pub const REPO: &str = "fits-ki/celestia";
+pub const REPO: &str = "Sternwarte-Hof/celestia";
 
 const LOCAL_PATH_ENV: &str = "CELESTIA_LSP_PATH";
 
@@ -32,50 +32,50 @@ const PINNED_ASSETS: &[PinnedServerAsset] = &[
     PinnedServerAsset {
         target: "aarch64-apple-darwin",
         asset_name: "celestia-lsp-aarch64-apple-darwin",
-        size_bytes: 1630368,
-        sha256: "cddc5c69b4ea3b544ddd7ec3ae8b96ae997c25e3b92a8c66c8c3cc91a6334134",
-        product_version: "0.1.1",
-        url: "https://github.com/fits-ki/celestia/releases/download/v0.1.1/celestia-lsp-aarch64-apple-darwin",
+        size_bytes: 1630192,
+        sha256: "e4507411b8cf7a456cb057e2c9b12d8be83d3b0ddd2f5ac8367976b6095a0a2b",
+        product_version: "0.1.2",
+        url: "https://github.com/Sternwarte-Hof/celestia/releases/download/v0.1.2/celestia-lsp-aarch64-apple-darwin",
     },
     PinnedServerAsset {
         target: "x86_64-apple-darwin",
         asset_name: "celestia-lsp-x86_64-apple-darwin",
-        size_bytes: 1722076,
-        sha256: "446ad68c0674ca8246fe6910312c3440912c63685469ff0b01bf9807b3b3cb4b",
-        product_version: "0.1.1",
-        url: "https://github.com/fits-ki/celestia/releases/download/v0.1.1/celestia-lsp-x86_64-apple-darwin",
+        size_bytes: 1721844,
+        sha256: "4c652579b8690858758f64ca038ec8946cc90ace4ab52f48c420340058fec9e9",
+        product_version: "0.1.2",
+        url: "https://github.com/Sternwarte-Hof/celestia/releases/download/v0.1.2/celestia-lsp-x86_64-apple-darwin",
     },
     PinnedServerAsset {
         target: "aarch64-unknown-linux-gnu",
         asset_name: "celestia-lsp-aarch64-unknown-linux-gnu",
-        size_bytes: 1851696,
-        sha256: "52db531c53dd94e6bfbf80067a6e4b852bc0eec3d17bf7663fd1f296e532487c",
-        product_version: "0.1.1",
-        url: "https://github.com/fits-ki/celestia/releases/download/v0.1.1/celestia-lsp-aarch64-unknown-linux-gnu",
+        size_bytes: 1851448,
+        sha256: "1f86d3069b8783625e324d90d64b794e96249ad0927ed1074a4f4f4c7b4afd51",
+        product_version: "0.1.2",
+        url: "https://github.com/Sternwarte-Hof/celestia/releases/download/v0.1.2/celestia-lsp-aarch64-unknown-linux-gnu",
     },
     PinnedServerAsset {
         target: "x86_64-unknown-linux-gnu",
         asset_name: "celestia-lsp-x86_64-unknown-linux-gnu",
-        size_bytes: 1966480,
-        sha256: "b6b5a35aad88a9eb9c58e155f0a50e761c5d946aa2ff26776ecbbad025ad478d",
-        product_version: "0.1.1",
-        url: "https://github.com/fits-ki/celestia/releases/download/v0.1.1/celestia-lsp-x86_64-unknown-linux-gnu",
+        size_bytes: 1966704,
+        sha256: "876b2a05ee88c39136b55bde769f3afb9c48bf42780e254dbfbb0e61ef33b165",
+        product_version: "0.1.2",
+        url: "https://github.com/Sternwarte-Hof/celestia/releases/download/v0.1.2/celestia-lsp-x86_64-unknown-linux-gnu",
     },
     PinnedServerAsset {
         target: "aarch64-pc-windows-msvc",
         asset_name: "celestia-lsp-aarch64-pc-windows-msvc.exe",
-        size_bytes: 1341440,
-        sha256: "641c3248a6bfc23fe1a28f1f30e60b7865dddde5695b8449cea3a15c864c6a99",
-        product_version: "0.1.1",
-        url: "https://github.com/fits-ki/celestia/releases/download/v0.1.1/celestia-lsp-aarch64-pc-windows-msvc.exe",
+        size_bytes: 1359360,
+        sha256: "07bc8be5f31860f795d3addb2786cc49183d37dfa917b98dcc5cfd5f1ba1b4d5",
+        product_version: "0.1.2",
+        url: "https://github.com/Sternwarte-Hof/celestia/releases/download/v0.1.2/celestia-lsp-aarch64-pc-windows-msvc.exe",
     },
     PinnedServerAsset {
         target: "x86_64-pc-windows-msvc",
         asset_name: "celestia-lsp-x86_64-pc-windows-msvc.exe",
-        size_bytes: 1645568,
-        sha256: "608fac434fede5a7b70a9afa69246c809a1ce5d301fd53429ac68ab4fc5b42d9",
-        product_version: "0.1.1",
-        url: "https://github.com/fits-ki/celestia/releases/download/v0.1.1/celestia-lsp-x86_64-pc-windows-msvc.exe",
+        size_bytes: 1645056,
+        sha256: "fc74e5bbd822d71d9dfba9029fa814198f521a24761fc86d5468140c02f1808d",
+        product_version: "0.1.2",
+        url: "https://github.com/Sternwarte-Hof/celestia/releases/download/v0.1.2/celestia-lsp-x86_64-pc-windows-msvc.exe",
     },
 ];
 

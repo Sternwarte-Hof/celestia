@@ -20,21 +20,21 @@ languages = [
     "languages/celestia-lua-module",
 ]
 name = "Celestia"
-repository = "https://github.com/fits-ki/celestia"
+repository = "https://github.com/Sternwarte-Hof/celestia"
 schema_version = 1
-version = "0.1.1"
+version = "0.1.2"
 
 [grammars.celestia_legacy_cel]
-repository = "https://github.com/fits-ki/tree-sitter-celestia-legacy-cel"
-rev = "e6875a205944e1db2208d15bdc34e884c4b8f3f4"
+repository = "https://github.com/Sternwarte-Hof/tree-sitter-celestia-legacy-cel"
+rev = "3cad65e1bbc05557cc9caf19e2292c8e6b133e34"
 
 [grammars.celestia_property_list]
-repository = "https://github.com/fits-ki/tree-sitter-celestia-property-list"
-rev = "39385ab17a799f0d611dee18223c32bbf3c4dab8"
+repository = "https://github.com/Sternwarte-Hof/tree-sitter-celestia-property-list"
+rev = "faec1c35f2c177de9109fbc2aa7b4a3f39f6c074"
 
 [grammars.celestia_record_data]
-repository = "https://github.com/fits-ki/tree-sitter-celestia-record-data"
-rev = "1e1dc1d83c48a09bcd206d90c3d8f28becbc1e98"
+repository = "https://github.com/Sternwarte-Hof/tree-sitter-celestia-record-data"
+rev = "5fee1886367a8bc5388bd8b2d3b2074230a3f738"
 
 [grammars.lua]
 repository = "https://github.com/tree-sitter-grammars/tree-sitter-lua"

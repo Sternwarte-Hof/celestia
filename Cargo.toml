@@ -1,10 +1,10 @@
 [package]
 name = "celestia-zed-extension"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2021"
 license = "MIT"
 authors = ["Tobias Feigel <info@feigel.it>"]
-repository = "https://github.com/fits-ki/celestia"
+repository = "https://github.com/Sternwarte-Hof/celestia"
 description = "Zed Extension for Celestia Authoring Formats"
 
 [lib]

@@ -2,7 +2,7 @@
 
 Zed Extension for Celestia Authoring Formats
 
-Public Release Adapter generated from canonical source [`fits-ki/celestia-zed`](https://github.com/fits-ki/celestia-zed).
+Public Release Adapter generated from canonical source [`Sternwarte-Hof/celestia-zed`](https://github.com/Sternwarte-Hof/celestia-zed).
 
 ## License
 
